@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Selamat Pagi</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Dancing+Script:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --pad: 14px;
+        --radius: 18px;
+        --shadow: 0 8px 26px rgba(0, 0, 0, 0.18);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 16px;
+        background: #e9eef6;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto,
+          'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji',
+          'Segoe UI Emoji';
+        display: grid;
+        place-items: center;
+        min-height: 100svh;
+      }
+
+      .card {
+        position: relative;
+        width: 100%;
+        max-width: 640px;
+        aspect-ratio: 1 / 1;
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        background: #000;
+        isolation: isolate;
+      }
+
+      .card img.bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0;
+        filter: contrast(1.02) saturate(1.02);
+      }
+
+      .card::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0) 0%,
+          rgba(0, 0, 0, 0.1) 30%,
+          rgba(0, 0, 0, 0.2) 100%
+        );
+        z-index: 1;
+      }
+
+      .content {
+        position: absolute;
+        inset: 0;
+        padding: clamp(10px, 3vw, 22px);
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        z-index: 2;
+      }
+
+      .top {
+        align-self: start;
+        line-height: 1.15;
+        font-weight: 800;
+        color: #fff;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+      }
+      .top .line1 {
+        font-size: clamp(16px, 5.4vw, 28px);
+        display: block;
+        margin-bottom: 0.2em;
+      }
+      .top .line2 {
+        color: #8c1007;
+        font-size: clamp(16px, 5.2vw, 26px);
+        display: inline;
+      }
+      .top .line3 {
+        font-family: 'Dancing Script', cursive;
+        color: #9929ea;
+        font-weight: 700;
+        font-size: clamp(18px, 6vw, 34px);
+        display: inline;
+        margin-left: 0.25em;
+      }
+
+      .mid {
+        align-self: center;
+        margin-top: clamp(6px, 2vw, 14px);
+      }
+      .mid .big {
+        color: #ffe100;
+        font-weight: 800;
+        font-size: clamp(28px, 10.5vw, 54px);
+        line-height: 1.05;
+        text-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+      }
+      .mid .desc {
+        margin-top: 0.3em;
+        color: #08cb00;
+        font-weight: 600;
+        font-size: clamp(12px, 3.4vw, 18px);
+        padding: 0.35em 0.55em;
+        background: rgba(255, 255, 255, 0.75);
+        border-radius: 10px;
+        display: inline-block;
+        backdrop-filter: blur(2px);
+      }
+
+      .bottom {
+        align-self: end;
+        font-weight: 800;
+        color: #154d71;
+        font-size: clamp(18px, 6vw, 32px);
+        text-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+        margin-bottom: clamp(4px, 1.5vw, 10px);
+      }
+
+      @media (max-width: 480px) {
+        :root {
+          --radius: 14px;
+        }
+        .mid .desc {
+          font-size: 12px;
+        }
+      }
+
+      @media (min-width: 481px) and (max-width: 640px) {
+        .top .line1 {
+          font-size: 24px;
+        }
+        .top .line2 {
+          font-size: 24px;
+        }
+        .top .line3 {
+          font-size: 30px;
+        }
+        .mid .big {
+          font-size: 46px;
+        }
+        .mid .desc {
+          font-size: 16px;
+        }
+        .bottom {
+          font-size: 28px;
+        }
+      }
+
+      @media (min-width: 641px) {
+        body {
+          padding: 28px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <img
+        class="bg"
+        src="https://scontent.fcgk32-1.fna.fbcdn.net/v/t39.30808-6/496933938_9605723729550629_5362110895656141939_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=104&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeGHqdKo0nQCaPdmEsV9IP8uSE1ykMpL8kRITXKQykvyRNG35io3DF-kFxu7DPRERZfk_8AZ0HiWc_6aCfuzS_nM&_nc_ohc=btrqK13CJb0Q7kNvwG9onyS&_nc_oc=AdmV0Go-sdGBYdhpeVaN5_AwM7HUORb9Yjbmc94eculoR5rLJQMhFUXJaf5syKatGKc&_nc_zt=23&_nc_ht=scontent.fcgk32-1.fna&_nc_gid=AniiFDz7raogmIX7foUBdw&oh=00_AfWJ_x8Gz1HlSP7CmZP4V61rFwuYLthVboBA7chLBS_EKA&oe=68A4A90A"
+        alt="Latar pagi dengan burung merpati"
+      />
+
+      <div class="content">
+        <div class="top">
+          <span class="line1">Kita awali bangun pagi</span>
+          <span class="line2">dengan ungkapan</span>
+          <span class="line3">rasa syukur</span>
+        </div>
+
+        <div class="mid">
+          <div class="big">Selamat pagi</div>
+          <div class="desc">Salam Sehat, Semangat dan Sukses selalu.</div>
+        </div>
+
+        <div class="bottom">selamat beraktivitas</div>
+      </div>
+    </main>
+  </body>
+</html>
